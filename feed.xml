@@ -7,6 +7,38 @@
   <description>Городская газета Нуржана. Выходит по пятницам.</description>
   <language>ru</language>
   <item>
+    <title>Стамбульские меморандумы: халяль-лаборатория для Нуржана и сухофрукты из Базар-Коргона</title>
+    <link>https://vnurzhan.com/news/stambul-memorandumy-halyal-nurzhan.html</link>
+    <guid>https://vnurzhan.com/news/stambul-memorandumy-halyal-nurzhan.html</guid>
+    <pubDate>Fri, 04 Dec 2026 11:00:00 +0600</pubDate>
+    <category>Экономика</category>
+    <description>Делегация зоны подписала в Стамбуле два меморандума о намерениях: об обучении и проверке образцов для службы халяль-сертификации в Нуржане и о пробных поставках абрикосов и грецких орехов из Базар-Коргона. Цен, объёмов и контрактов пока нет.</description>
+  </item>
+  <item>
+    <title>Зимний баланс «Ирадэнерго»: экспорт по графику, закупок электроэнергии не будет</title>
+    <link>https://vnurzhan.com/news/zimnyaya-elektroenergiya-toktogul-ekspert.html</link>
+    <guid>https://vnurzhan.com/news/zimnyaya-elektroenergiya-toktogul-ekspert.html</guid>
+    <pubDate>Fri, 04 Dec 2026 09:40:00 +0600</pubDate>
+    <category>Экономика</category>
+    <description>«Ирадэнерго» заявляет, что зимний максимум нагрузки будет покрыт собственными станциями, а закупать электроэнергию за границей компания не планирует. Токтогульское водохранилище продолжает сработку.</description>
+  </item>
+  <item>
+    <title>Дизтопливо для весенней посевной: министр просит у «НурГаза» долю в 75%</title>
+    <link>https://vnurzhan.com/news/dizel-posevnaya-nurgaz-dolya.html</link>
+    <guid>https://vnurzhan.com/news/dizel-posevnaya-nurgaz-dolya.html</guid>
+    <pubDate>Fri, 04 Dec 2026 08:20:00 +0600</pubDate>
+    <category>Экономика</category>
+    <description>Министр сельского хозяйства и водных ресурсов Мелис Нурматов попросил увеличить долю нуржанского дизтоплива в весенней посевной 2027 года с 61% до 75%. «НурГаз» обещал изучить просьбу и ответить к середине января.</description>
+  </item>
+  <item>
+    <title>«Эски-Арык»: на последние 9 километров канала объявлен тендер</title>
+    <link>https://vnurzhan.com/news/eski-aryk-tender-devyat-kilometrov.html</link>
+    <guid>https://vnurzhan.com/news/eski-aryk-tender-devyat-kilometrov.html</guid>
+    <pubDate>Fri, 04 Dec 2026 07:00:00 +0600</pubDate>
+    <category>Город</category>
+    <description>Министерство сельского хозяйства и водных ресурсов объявило тендер на третий, заключительный этап реконструкции канала Эски-Арык в Чуйском районе. Лот оценён в 41,5 млн сомов, работы хотят закончить до поливного сезона 2028 года.</description>
+  </item>
+  <item>
     <title>Налог с продаж топлива вырос на 9%: 468 млн сомов за десять месяцев</title>
     <link>https://vnurzhan.com/news/nalog-s-prodazh-topliva-468-millionov.html</link>
     <guid>https://vnurzhan.com/news/nalog-s-prodazh-topliva-468-millionov.html</guid>
@@ -213,30 +245,6 @@
     <pubDate>Mon, 26 Oct 2026 10:20:00 +0600</pubDate>
     <category>Экономика</category>
     <description>Министерство экономики оценивает сельхозпроизводство за январь–сентябрь в 6,1 млрд сомов. Объём вырос на 12%, стоимость — лишь на 6%.</description>
-  </item>
-  <item>
-    <title>Нефтегазовая конференция собрала 700 участников</title>
-    <link>https://vnurzhan.com/news/neftegazovaya-konferentsiya-itogi.html</link>
-    <guid>https://vnurzhan.com/news/neftegazovaya-konferentsiya-itogi.html</guid>
-    <pubDate>Sat, 24 Oct 2026 12:00:00 +0600</pubDate>
-    <category>Экономика</category>
-    <description>Ежегодная Нуржанская нефтегазовая конференция НурГаза завершилась во Дворце металлургов. Участников стало почти на 40% больше, чем год назад.</description>
-  </item>
-  <item>
-    <title>Второй НПЗ на юге: в Кочкор-Ате пока только изучают</title>
-    <link>https://vnurzhan.com/news/vtoroy-npz-kochkor-ata.html</link>
-    <guid>https://vnurzhan.com/news/vtoroy-npz-kochkor-ata.html</guid>
-    <pubDate>Sat, 24 Oct 2026 09:45:00 +0600</pubDate>
-    <category>Официально</category>
-    <description>Вице-губернатор Айдар Максат назвал возможное строительство малого завода в Кочкор-Ате планом для изучения, а не решением.</description>
-  </item>
-  <item>
-    <title>Уголь на зиму: в Кыргызстане цены заморозили, у нас — нет</title>
-    <link>https://vnurzhan.com/news/ugol-bez-potolka-tsen.html</link>
-    <guid>https://vnurzhan.com/news/ugol-bez-potolka-tsen.html</guid>
-    <pubDate>Fri, 23 Oct 2026 17:30:00 +0600</pubDate>
-    <category>Экономика</category>
-    <description>С 22 октября в Кыргызстане действует 90-дневный контроль цен на уголь для населения. В Ираде регулирования цен на бытовой уголь нет и не планируется.</description>
   </item>
 </channel>
 </rss>
